@@ -1,0 +1,1 @@
+# One-dimensional_arrays_Basic_operations_with_arrays_ktp_lab7
